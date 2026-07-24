@@ -250,10 +250,9 @@ This project demonstrates
 
 ## 👨‍💻 Author
 
-**Sarthak Mukherjee**
+**Sayar Sekhar Ghosh**
 
-- LinkedIn: https://linkedin.com/in/sarthak-mukherjee-66271220a
-- GitHub: https://github.com/yourusername
+- GitHub: https://github.com/SAYAR123
 
 ---
 
